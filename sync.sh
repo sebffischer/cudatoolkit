@@ -19,6 +19,7 @@ for pkg_dir in "$SCRIPT_DIR"/cuda*/; do
   cp "$SCRIPT_DIR/shared/LICENSE" "$pkg_dir/LICENSE"
   mkdir -p "$pkg_dir/R"
   cp "$SCRIPT_DIR/shared/R/paths.R" "$pkg_dir/R/paths.R"
+  cp "$SCRIPT_DIR/shared/R/package.R" "$pkg_dir/R/package.R"
 
   # Read version info
   . "$pkg_dir/inst/cuda-version.env"

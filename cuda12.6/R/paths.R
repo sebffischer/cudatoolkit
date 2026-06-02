@@ -14,8 +14,11 @@
   }
   subdir <- .component_subdir_env$map[[component]]
   if (is.null(subdir)) {
-    stop(sprintf("Unknown component: '%s'. Available: %s",
-                 component, paste(names(.component_subdir_env$map), collapse = ", ")))
+    stop(sprintf(
+      "Unknown component: '%s'. Available: %s",
+      component,
+      paste(names(.component_subdir_env$map), collapse = ", ")
+    ))
   }
   subdir
 }
@@ -26,8 +29,11 @@
 #' @return A character string with the path to the installed component files.
 #' @export
 cuda_path <- function(component) {
-  system.file(file.path("nvidia", .component_subdir(component)),
-              package = packageName(), mustWork = TRUE)
+  system.file(
+    file.path("nvidia", .component_subdir(component)),
+    package = packageName(),
+    mustWork = TRUE
+  )
 }
 
 #' Path to the shared library directory

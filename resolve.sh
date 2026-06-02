@@ -50,7 +50,8 @@ for pkg_dir in "$SCRIPT_DIR"/cuda*/; do
     cusolver  nvidia_cusolver           ${WHEEL_SUBDIR}  lib,include no
     cusparse  nvidia_cusparse           ${WHEEL_SUBDIR}  lib,include no
     nvjitlink nvidia_nvjitlink          ${WHEEL_SUBDIR}  lib,include no
-    nvcc      nvidia_cuda_nvcc          ${WHEEL_SUBDIR}  bin,include,nvvm no
+    nvcc      nvidia_cuda_nvcc          ${WHEEL_SUBDIR}  bin,include no
+    nvvm      nvidia_nvvm               ${WHEEL_SUBDIR}  lib,include,nvvm no
     "
     CUDNN_PKG="nvidia_cudnn_cu${CUDA_MAJOR}"
     NCCL_PKG="nvidia_nccl_cu${CUDA_MAJOR}"
